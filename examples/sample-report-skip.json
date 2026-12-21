@@ -1,0 +1,29 @@
+{
+  "proposal_name": "Urgent upgrade, calldata differs from text",
+  "proposal_type": "protocol_upgrade",
+  "score": 5,
+  "verdict": "DO NOT SUPPORT",
+  "treasury_share_pct": 37.5,
+  "suggested_max_spend_usd": 400000.0,
+  "components": {
+    "process": 2,
+    "treasury_exposure": 0,
+    "execution_safety": 0,
+    "legitimacy": 3
+  },
+  "hard_blockers": [
+    "Executable calldata does NOT match the proposal text.",
+    "Binding protocol_upgrade with no timelock.",
+    "Treasury recipient is unknown or unverified.",
+    "Single proposal spends 37.5% of the treasury (>25%).",
+    "Unknown proposer asking for >5% of the treasury."
+  ],
+  "notes": [
+    "Proposer is not a known, accountable contributor.",
+    "Only 0 day(s) of discussion before the vote.",
+    "Treasury spend is 37.50% of the treasury ($3,000,000 of $8,000,000).",
+    "No timelock between passing and execution.",
+    "Turnout so far is only 25% of quorum.",
+    "A conflict of interest exists but was not disclosed."
+  ]
+}

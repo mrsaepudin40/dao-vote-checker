@@ -1,0 +1,18 @@
+{
+  "proposal_name": "Small grants round, known recipient",
+  "proposal_type": "treasury_grant",
+  "score": 100,
+  "verdict": "VOTE",
+  "treasury_share_pct": 0.5,
+  "suggested_max_spend_usd": 400000.0,
+  "components": {
+    "process": 25,
+    "treasury_exposure": 25,
+    "execution_safety": 25,
+    "legitimacy": 25
+  },
+  "hard_blockers": [],
+  "notes": [
+    "Treasury spend is 0.50% of the treasury ($40,000 of $8,000,000)."
+  ]
+}
